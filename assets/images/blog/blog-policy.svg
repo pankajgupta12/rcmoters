@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="EV subsidy policy illustration"><title>EV subsidy policy illustration</title><defs><linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a1c4d"/><stop offset="1" stop-color="#7b3fa0"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#sky)"/>
+<circle cx="660" cy="90" r="46" fill="#C6F432" opacity=".85"/><circle cx="660" cy="90" r="70" fill="#C6F432" opacity=".12"/>
+<rect x="0" y="240" width="50" height="90" rx="3" fill="#ffffff" opacity="0.08"/><rect x="70" y="187" width="62" height="143" rx="3" fill="#ffffff" opacity="0.10500000000000001"/><rect x="130" y="134" width="74" height="196" rx="3" fill="#ffffff" opacity="0.13"/><rect x="210" y="191" width="50" height="139" rx="3" fill="#ffffff" opacity="0.15500000000000003"/><rect x="270" y="138" width="62" height="192" rx="3" fill="#ffffff" opacity="0.08"/><rect x="350" y="195" width="74" height="135" rx="3" fill="#ffffff" opacity="0.10500000000000001"/><rect x="420" y="142" width="50" height="188" rx="3" fill="#ffffff" opacity="0.13"/><rect x="500" y="199" width="62" height="131" rx="3" fill="#ffffff" opacity="0.15500000000000003"/><rect x="560" y="146" width="74" height="184" rx="3" fill="#ffffff" opacity="0.08"/><rect x="640" y="203" width="50" height="127" rx="3" fill="#ffffff" opacity="0.10500000000000001"/><rect x="700" y="150" width="62" height="180" rx="3" fill="#ffffff" opacity="0.13"/><rect x="770" y="207" width="74" height="123" rx="3" fill="#ffffff" opacity="0.15500000000000003"/><rect x="90" y="110" width="170" height="210" rx="12" fill="#ffffff" opacity=".95"/><rect x="112" y="136" width="126" height="12" rx="6" fill="#7b3fa0"/>
+<rect x="112" y="168" width="126" height="8" rx="4" fill="#c7cbd3"/><rect x="112" y="192" width="96" height="8" rx="4" fill="#c7cbd3"/><rect x="112" y="216" width="126" height="8" rx="4" fill="#c7cbd3"/><rect x="112" y="240" width="96" height="8" rx="4" fill="#c7cbd3"/><rect x="112" y="264" width="126" height="8" rx="4" fill="#c7cbd3"/>
+<circle cx="228" cy="292" r="22" fill="#C6F432"/><path d="M218 292 L226 300 L240 284" stroke="#0b1320" stroke-width="5" fill="none" stroke-linecap="round"/>
+<rect y="330" width="800" height="120" fill="#0b1320" opacity=".55"/>
+<line x1="0" y1="392" x2="800" y2="392" stroke="#ffffff" stroke-width="5" stroke-dasharray="40 30" opacity=".5"/>
+<svg x="320" y="160" width="420" height="280" viewBox="0 0 600 400"><defs>
+  <linearGradient id="n0body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4a14f"/><stop offset=".55" stop-color="#F28C28"/><stop offset="1" stop-color="#ae651d"/></linearGradient>
+  <linearGradient id="n0glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cfe9ff" stop-opacity=".95"/><stop offset="1" stop-color="#6b8cae" stop-opacity=".75"/></linearGradient>
+  <radialGradient id="n0light"><stop offset="0" stop-color="#fffbe0"/><stop offset="1" stop-color="#ffd84d"/></radialGradient>
+</defs>
+<ellipse cx="320" cy="362" rx="255" ry="12" fill="#0b1320" opacity=".16"/>
+<g><circle cx="140" cy="318" r="40" fill="#1b1f26"/><circle cx="140" cy="318" r="36" fill="none" stroke="#2f353f" stroke-width="2"/>
+<circle cx="140" cy="318" r="24.0" fill="#aeb6c1"/><circle cx="140" cy="318" r="20.8" fill="#dfe4ea"/><line x1="140" y1="318" x2="160.0" y2="318.0" stroke="#8b939e" stroke-width="4.8" stroke-linecap="round"/><line x1="140" y1="318" x2="146.2" y2="337.0" stroke="#8b939e" stroke-width="4.8" stroke-linecap="round"/><line x1="140" y1="318" x2="123.8" y2="329.8" stroke="#8b939e" stroke-width="4.8" stroke-linecap="round"/><line x1="140" y1="318" x2="123.8" y2="306.2" stroke="#8b939e" stroke-width="4.8" stroke-linecap="round"/><line x1="140" y1="318" x2="146.2" y2="299.0" stroke="#8b939e" stroke-width="4.8" stroke-linecap="round"/>
+<circle cx="140" cy="318" r="6.8" fill="#4b5563"/></g><g><circle cx="455" cy="318" r="44" fill="#1b1f26"/><circle cx="455" cy="318" r="40" fill="none" stroke="#2f353f" stroke-width="2"/>
+<circle cx="455" cy="318" r="26.4" fill="#aeb6c1"/><circle cx="455" cy="318" r="22.9" fill="#dfe4ea"/><line x1="455" y1="318" x2="477.0" y2="318.0" stroke="#8b939e" stroke-width="5.3" stroke-linecap="round"/><line x1="455" y1="318" x2="461.8" y2="338.9" stroke="#8b939e" stroke-width="5.3" stroke-linecap="round"/><line x1="455" y1="318" x2="437.2" y2="330.9" stroke="#8b939e" stroke-width="5.3" stroke-linecap="round"/><line x1="455" y1="318" x2="437.2" y2="305.1" stroke="#8b939e" stroke-width="5.3" stroke-linecap="round"/><line x1="455" y1="318" x2="461.8" y2="297.1" stroke="#8b939e" stroke-width="5.3" stroke-linecap="round"/>
+<circle cx="455" cy="318" r="7.5" fill="#4b5563"/></g>
+<rect x="230" y="264" width="322" height="16" rx="4" fill="#2b3038"/>
+<path d="M140 292 L240 292 L240 306 L150 306 Z" fill="#2b3038"/>
+
+<rect x="104" y="58" width="146" height="30" rx="14" fill="#854d16"/>
+<rect x="118" y="60" width="118" height="7" rx="3.5" fill="#ffffff" opacity=".18"/>
+<polygon points="118,88 182,88 172,198 110,198" fill="url(#n0glass)" stroke="#262b33" stroke-width="6" stroke-linejoin="round"/>
+<line x1="124" y1="98" x2="150" y2="150" stroke="#ffffff" stroke-width="4" opacity=".45" stroke-linecap="round"/>
+<line x1="150" y1="262" x2="140" y2="318" stroke="#3a404a" stroke-width="10" stroke-linecap="round"/>
+<path d="M96 312 A46 46 0 0 1 186 304" fill="none" stroke="#ce7722" stroke-width="10" stroke-linecap="round"/>
+<path d="M104 198 L182 198 L194 266 L112 266 Q100 240 104 198 Z" fill="url(#n0body)"/>
+<ellipse cx="108" cy="218" rx="8" ry="12" fill="url(#n0light)" stroke="#262b33" stroke-width="2"/>
+<rect x="114" y="246" width="14" height="6" rx="3" fill="#ffb020"/>
+<line x1="170" y1="198" x2="186" y2="150" stroke="#262b33" stroke-width="6" stroke-linecap="round"/>
+<line x1="176" y1="146" x2="198" y2="154" stroke="#262b33" stroke-width="7" stroke-linecap="round"/>
+<rect x="198" y="176" width="62" height="16" rx="7" fill="#3a2f2a"/><rect x="246" y="128" width="15" height="60" rx="7" fill="#3a2f2a"/>
+<rect x="232" y="86" width="9" height="180" fill="#2b3038"/>
+<path d="M180 300 L180 216 Q180 200 196 200 L240 200 L240 300 Z" fill="url(#n0body)"/>
+<rect x="190" y="236" width="48" height="7" rx="3.5" fill="#C6F432"/>
+<rect x="240" y="206" width="308" height="58" rx="5" fill="url(#n0body)"/><line x1="268" y1="214" x2="268" y2="258" stroke="#b6691e" stroke-width="3"/><line x1="302" y1="214" x2="302" y2="258" stroke="#b6691e" stroke-width="3"/><line x1="336" y1="214" x2="336" y2="258" stroke="#b6691e" stroke-width="3"/><line x1="370" y1="214" x2="370" y2="258" stroke="#b6691e" stroke-width="3"/><line x1="404" y1="214" x2="404" y2="258" stroke="#b6691e" stroke-width="3"/><line x1="438" y1="214" x2="438" y2="258" stroke="#b6691e" stroke-width="3"/><line x1="472" y1="214" x2="472" y2="258" stroke="#b6691e" stroke-width="3"/><line x1="506" y1="214" x2="506" y2="258" stroke="#b6691e" stroke-width="3"/>
+<rect x="240" y="206" width="308" height="8" rx="4" fill="#f6af69"/>
+<rect x="262" y="160" width="120" height="46" rx="4" fill="#b88a5a"/><rect x="262" y="160" width="120" height="8" fill="#a37548"/>
+<rect x="392" y="172" width="80" height="34" rx="4" fill="#c99b68"/><rect x="480" y="182" width="56" height="24" rx="4" fill="#b88a5a"/>
+<text x="400" y="246" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff" letter-spacing="1">RCMotors</text>
+<rect x="546" y="236" width="9" height="22" rx="3" fill="#ff4d4f"/></svg></svg>
