@@ -1,0 +1,13 @@
+{
+  "name": "rcmotors-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "RCMotors static website (HTML, Bootstrap 5, vanilla JS)",
+  "scripts": {
+    "check": "node tools/check-site.js",
+    "serve": "python -m http.server 8080"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
