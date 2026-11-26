@@ -114,7 +114,12 @@ img { max-width: 100%; height: auto; }
 @keyframes dropIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 
 @media (max-width: 991.98px) {
+  /* backdrop-filter makes the header the containing block for position:fixed
+     descendants, which would clip the off-canvas menu to the header's height. */
+  .vr-header { backdrop-filter: none; -webkit-backdrop-filter: none; background: #fff; }
   .vr-navbar .offcanvas { max-width: 320px; }
+  .vr-navbar .navbar-nav { width: 100%; margin: 0 !important; }
+  .vr-navbar .dropdown-toggle { width: 100%; text-align: left; background: none; border-left: 0; border-right: 0; border-top: 0; }
   .vr-navbar .offcanvas-body { display: flex; flex-direction: column; }
   .vr-navbar .nav-link { padding: 0.75rem 0.25rem !important; border-bottom: 1px solid var(--vr-border); display: flex; justify-content: space-between; align-items: center; }
   .vr-navbar .nav-link::after { display: none; }
